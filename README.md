@@ -6,9 +6,9 @@
 ##
 <div>
 <p align='center'>
-<a href="https://github.com/thalytafarias97">
-<img src="https://github-readme-stats.vercel.app/api?username=thalytafarias97&show_icons=true&count_private=true&theme=radical">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalytafarias97&layout=donut&theme=radical"></img>
+<a href="https://github.com/thalyfariasdev">
+<img src="https://github-readme-stats.vercel.app/api?username=thalyfariasdev&show_icons=true&count_private=true&theme=radical">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalyfariasdev&layout=donut&theme=radical"></img>
 </p>
 </div>
 
